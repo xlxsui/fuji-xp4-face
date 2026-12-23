@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="bold" font-family="sans-serif">一轮补搜延迟三档算账（假设吞吐，E1 未真机）</text>
+<text x="450" y="56" text-anchor="middle" font-size="13" fill="#555" font-family="sans-serif">越低越好 · GFX100 口径 · 只在机内现有检测+AF5 失败后排队跑</text>
+<rect x="250" y="64" width="16" height="16" fill="#8a8f98"/><text x="272" y="78" font-size="13" font-family="sans-serif">保守 80</text>
+<rect x="420" y="64" width="16" height="16" fill="#1e7a4c"/><text x="442" y="78" font-size="13" font-family="sans-serif">典型 300</text>
+<rect x="590" y="64" width="16" height="16" fill="#2e6da4"/><text x="612" y="78" font-size="13" font-family="sans-serif">乐观 800 MMAC/s</text>
+<rect x="90" y="422" width="54" height="38" fill="#8a8f98"/>
+<text x="117" y="416" text-anchor="middle" font-size="14" font-family="sans-serif">38ms</text>
+<rect x="152" y="450" width="54" height="10" fill="#1e7a4c"/>
+<text x="179" y="444" text-anchor="middle" font-size="14" font-family="sans-serif">10ms</text>
+<rect x="214" y="456" width="54" height="4" fill="#2e6da4"/>
+<text x="241" y="450" text-anchor="middle" font-size="14" font-family="sans-serif">4ms</text>
+<text x="183" y="486" text-anchor="middle" font-size="14" font-family="sans-serif">300万 MAC</text>
+<rect x="350" y="347" width="54" height="113" fill="#8a8f98"/>
+<text x="377" y="341" text-anchor="middle" font-size="14" font-family="sans-serif">113ms</text>
+<rect x="412" y="430" width="54" height="30" fill="#1e7a4c"/>
+<text x="439" y="424" text-anchor="middle" font-size="14" font-family="sans-serif">30ms</text>
+<rect x="474" y="449" width="54" height="11" fill="#2e6da4"/>
+<text x="501" y="443" text-anchor="middle" font-size="14" font-family="sans-serif">11ms</text>
+<text x="443" y="486" text-anchor="middle" font-size="14" font-family="sans-serif">900万 MAC 设计封顶</text>
+<rect x="610" y="122" width="54" height="338" fill="#8a8f98"/>
+<text x="637" y="116" text-anchor="middle" font-size="14" font-family="sans-serif">338ms</text>
+<rect x="672" y="370" width="54" height="90" fill="#1e7a4c"/>
+<text x="699" y="364" text-anchor="middle" font-size="14" font-family="sans-serif">90ms</text>
+<rect x="734" y="426" width="54" height="34" fill="#2e6da4"/>
+<text x="761" y="420" text-anchor="middle" font-size="14" font-family="sans-serif">34ms</text>
+<text x="703" y="486" text-anchor="middle" font-size="14" font-family="sans-serif">2700万 MAC 不许全跑</text>
+<line x1="80" y1="460" x2="850" y2="460" stroke="#333"/>
+<text x="450" y="505" text-anchor="middle" font-size="12" fill="#555" font-family="sans-serif">900万封顶典型档 30ms ≈ 6 帧切片（5ms/帧）；保守档 113ms ≈ 23 帧</text></svg>
