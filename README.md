@@ -149,7 +149,7 @@ cargo run --release -- --model models/ac48/model.json --input "照片.jpg" --wor
 
 其他机型可复用三窗与缩放算法，并适配检测输入、AF区域、完成反馈、历史状态和坐标回映。具体入口及编译方法见 [开发与适配](docs/开发与适配.md)，来源和许可见 [UPSTREAM.md](UPSTREAM.md)。
 
-[AF5 RC1 可选 ARM C 模块及测试方法](firmware/af5/README.md) · 与 V1.9 AF-C 搭配使用。
+[AF5 RC4 可选 ARM C 模块及测试方法](firmware/af5/README.md) · 与 V1.9 AF-C 搭配使用。
 
 ## 研究目录
 
