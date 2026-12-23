@@ -200,7 +200,7 @@ bench 输出头条组应复现：V0 误差 25.063 / 抖动 1.4567 /
 - `research/stock_af_refinement/stock_baseline.py` — V0 原厂形态基线
 - `research/stock_af_refinement/bench_stock_af_refinement.py` — 自包含 bench
 - `research/stock_af_refinement/test_stock_af_refinement.py` — 自测 20 项
-- `docs/STOCK_AF_REFINEMENT_RESEARCH.md` — 全量研究摘要（逐版 V2.3–V3.9）
-- `docs/AF_DICTIONARY.md` — 术语/字段/参数/公式字典
-- `docs/STOCK_AF_REFINEMENT_TEST_CHECKLIST.md` — 真机测试清单
-- `docs/stock_af_v0_vs_v1.svg` — 四指标柱状图
+- `research/stock_af_refinement/STOCK_AF_REFINEMENT_RESEARCH.md` — 全量研究摘要（逐版 V2.3–V3.9）
+- `research/stock_af_refinement/AF_DICTIONARY.md` — 术语/字段/参数/公式字典
+- `research/stock_af_refinement/STOCK_AF_REFINEMENT_TEST_CHECKLIST.md` — 真机测试清单
+- `research/stock_af_refinement/stock_af_v0_vs_v1.svg` — 四指标柱状图

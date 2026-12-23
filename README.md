@@ -150,3 +150,10 @@ cargo run --release -- --model models/ac48/model.json --input "照片.jpg" --wor
 其他机型可复用三窗与缩放算法，并适配检测输入、AF区域、完成反馈、历史状态和坐标回映。具体入口及编译方法见 [开发与适配](docs/开发与适配.md)，来源和许可见 [UPSTREAM.md](UPSTREAM.md)。
 
 [AF5 RC1 可选 ARM C 模块及测试方法](firmware/af5/README.md) · 与 V1.9 AF-C 搭配使用。
+
+## 研究目录
+
+以下项目由 irves3h 贡献，独立于固件构建和默认检测流程。
+
+- [对焦管线研究](research/stock_af_refinement/STOCK_AF_REFINEMENT_V1.md) 包含候选关联、运动预测、显示平滑和可运行的合成测试。
+- [轻量主体检测展望](research/small_model_detection/SMALL_MODEL_OBJECT_DETECTION_OUTLOOK.md) 讨论动物、鸟和车辆检测的样本与算力预算，附[研究记录](research/small_model_detection/SMALL_MODEL_OBJECT_DETECTION_RESEARCH.md)和[测试清单](research/small_model_detection/SMALL_MODEL_OBJECT_DETECTION_TEST_CHECKLIST.md)。
