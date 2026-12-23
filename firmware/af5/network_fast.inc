@@ -1,10 +1,13 @@
 /* 中心回归网络快速版：通道内循环四路点积（ARM smlad，
  * 主机等价展开）。与 network.inc 数学等价，逐位一致
- * 由 equivalence 测试验证。保守下限口径：指令数约
- * 降至标量版 1/3–1/4。 */
+ * 由 equivalence 测试验证。实际指令数依编译器与目标配置而变。 */
 /* 需先包含 direct.h（与 network.inc 共用权重） */
+/* 对齐的四通道向量用两条双乘加完成点积。 */
 static inline int dot4s(const signed char *x,const signed char *w,int s){
 #ifdef __arm__
+    /* 首层单通道走标量。后续层通道数为 8、12、16，步幅均为四的倍数。 */
+    x=__builtin_assume_aligned(x,4);
+    w=__builtin_assume_aligned(w,4);
     unsigned v,y;__builtin_memcpy(&v,x,4);__builtin_memcpy(&y,w,4);
     unsigned a,b;
     __asm__("sxtb16 %0,%2\n\tsxtb16 %1,%3":"=&r"(a),"=&r"(b):"r"(v),"r"(y));
@@ -17,6 +20,7 @@ static inline int dot4s(const signed char *x,const signed char *w,int s){
     return s;
 #endif
 }
+/* 卷积块按通道四个一组累加，尾部采用标量。 */
 static __attribute__((noinline)) void block_fast(const signed char* in,signed char* out,int* scores,int n,int ic,int oc,int stride,int radius,const signed char* w,const int *b,const int *s){
  for(int y=0;y<n;y+=stride)for(int x=0;x<n;x+=stride)for(int k=0;k<oc;k++){
   int a=b[k],d=2*radius+1;
@@ -31,6 +35,7 @@ static __attribute__((noinline)) void block_fast(const signed char* in,signed ch
   if(scores)*scores++=a;else *out++=a<0?0:a>127?127:a;
  }
 }
+/* 中心回归的四个卷积层和最终四项输出。 */
 static void net_fast(signed char* input,signed char* a,signed char* b,int* scores){
  block_fast(input,a,0,32,1,8,2,1,w0,b0,s0);
  block_fast(a,b,0,16,8,12,2,1,w1,b1,s1);
